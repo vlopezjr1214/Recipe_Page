@@ -1,0 +1,27 @@
+body {
+    background-color: lightgray;
+}
+
+h1, p, figure {
+    text-align: center;
+
+}
+
+span {
+    color: gray;
+}
+
+img {
+    width: 100%;
+    aspect-ratio: 1;
+    max-width: 340px;
+    max-height: 340px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    margin-bottom: 10px;
+}
